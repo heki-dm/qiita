@@ -42,15 +42,24 @@ README には「今後もクラウド同期を追加する予定はない」と�
 
 ### Postman との違い
 
-| 観点                 | Postman                                  | Bruno                                         |
-| -------------------- | ---------------------------------------- | --------------------------------------------- |
-| コレクションの保存先 | クラウド（ワークスペース）               | ローカルのフォルダ（テキストファイル）        |
-| アカウント           | 必要                                     | 不要                                          |
-| 共有方法             | ワークスペースへの招待                   | Git リポジトリ                                |
-| 変更履歴・レビュー   | Postman 内の機能                         | Git の diff / プルリクエスト                  |
-| ライセンス           | プロプライエタリ                         | MIT（OSS）                                    |
+| 観点                       | Postman                                                          | Bruno                                         |
+| -------------------------- | ---------------------------------------------------------------- | --------------------------------------------- |
+| コレクションの保存先       | クラウド（ワークスペース）                                       | ローカルのフォルダ（テキストファイル）        |
+| アカウント                 | 基本は必要（サインインなしで使えるのは機能を絞った API Client のみ） | 不要                                          |
+| 共有方法                   | ワークスペースへの招待                                           | Git リポジトリ                                |
+| 無料で共同作業できる人数   | Free プランは 1 ユーザーまで                                     | 制限なし（Git で配るだけ）                    |
+| 権限管理                   | Postman のワークスペース側で管理                                 | リポジトリのアクセス権がそのまま使える        |
+| リクエストの送信経路       | Web 版は Postman のクラウド（Cloud Agent）を経由する場合がある   | 手元の PC から直接送信                        |
+| 変更履歴・レビュー         | Postman 内の機能                                                 | Git の diff / プルリクエスト                  |
+| ライセンス                 | プロプライエタリ                                                 | MIT（OSS）                                    |
 
 Postman のようにクラウド上で同期される便利さはありませんが、そのぶん **API のコードと同じリポジトリにコレクションを置ける** のが大きな違いです。API の仕様を変えたプルリクエストに、コレクションの変更も一緒に含められます。
+
+特に効いてくるのが人数です。2026 年 11 月時点の Postman の料金ページでは、**Free プランで使えるのは 1 ユーザーまで** で、チームで共有するには Team プラン（年払いで $19 / ユーザー / 月）以上が必要です。Bruno なら、リポジトリにアクセスできる人は何人でも同じコレクションを使えます。
+
+:::note
+Bruno 公式にも [Bruno vs Postman の比較ページ](https://www.usebruno.com/compare/bruno-vs-postman) があり、ここでは保存方法やオフライン動作のほか、セキュリティ、ベンダーロックイン、運用負荷などの観点でも比較しています。ただし Bruno 側が書いたページなので、Postman についての記述には古いものも含まれます。たとえば「ローカルでのコレクション実行は月 25 回を超えると課金」とありますが、Postman の現在のプランではコレクション実行は無制限です。Postman 側の条件は [Postman の料金ページ](https://www.postman.com/pricing/) で確認するのがおすすめです。
+:::
 
 ## コレクションはただのファイル
 
@@ -217,6 +226,9 @@ API のコードと同じリポジトリにリクエスト集を置いておく�
 
 - [Bruno 公式サイト](https://www.usebruno.com/)
 - [Bruno 料金プラン](https://www.usebruno.com/pricing)
+- [Bruno vs Postman - Bruno](https://www.usebruno.com/compare/bruno-vs-postman)
+- [Pricing - Postman](https://www.postman.com/pricing/)
+- [About the Postman Agent - Postman Docs](https://learning.postman.com/docs/getting-started/basics/about-postman-agent/)
 - [Bruno Docs](https://docs.usebruno.com/)
 - [usebruno/bruno - GitHub](https://github.com/usebruno/bruno)
 - [Git Integration - Bruno Docs](https://docs.usebruno.com/git-integration/overview)
