@@ -76,6 +76,14 @@ my-collection/
 以前からの形式である `.bru`（Bru Markup Language）も引き続きサポートされています。古いコレクションは `bruno.json` と `.bru` ファイルで構成されていますが、YAML への移行機能も用意されています。同じワークスペース内で両方の形式を混在させることもできます。
 :::
 
+実際に `.bru` 形式のコレクションを開くと、こんな感じです。左のファイル一覧がそのままリクエスト集で、ファイルを開くとリクエストの編集と実行ができます。
+
+![VS Code の Bruno 拡張でコレクションを開き、リクエストを実行した画面](https://raw.githubusercontent.com/heki-dm/qiita/main/images/bruno/bruno-vscode.png)
+
+:::note info
+この画面は VS Code の Bruno 拡張です。デスクトップアプリと同じようにリクエストの編集・実行ができるので、普段 VS Code を使っているならエディタから出ずに済みます。コレクションは [Ramen API](https://github.com/yusukebe/ramen-api) を叩くサンプル（[heki-dm/ramen-api-bruno](https://github.com/heki-dm/ramen-api-bruno)）です。
+:::
+
 ## Git で配る
 
 ここが一番伝えたいところです。
