@@ -31,5 +31,7 @@ description: このリポジトリの Qiita プレビューサーバ（npx qiita
 ## 注意
 
 - ブラウザは Claude アプリのブラウザペインを使う（localhost のページのため）。
+- 記事内の画像は `loading="lazy"` なので、ブラウザペインが非表示だと読み込まれない（`naturalWidth` が 0 のまま）。確認するときは `img.loading = 'eager'; img.src = img.src` で読み込み直すか、ユーザーにペインを表示してもらう。
+- 外部画像は Qiita の画像プロキシ（`qiita-user-contents.imgix.net`）経由で表示される。このリポジトリの画像を `raw.githubusercontent.com` で参照した場合、push 直後は imgix が 404 をキャッシュすることがあり、表示されるまで 5 分ほどかかる。元の URL が 200 なら、少し待ってから確認する。
 - プレビューを起動しても Qiita には投稿されない。投稿は `qiita-cli` Skill の `npx qiita publish` を参照。
 - `credentials.json` が見つからないエラーが出たら、ユーザーに `npx qiita login` を自分のターミナルで実行してもらう（`qiita-cli` Skill 参照）。
