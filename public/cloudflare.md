@@ -1,14 +1,14 @@
 ---
 title: Cloudflare のサービスを IaaS と比べて整理する：何が置き換えられて、何が置き換えられないか
 tags:
-  - Cloudflare
+  - cloudflare
   - AWS
   - CloudflareWorkers
   - インフラ
   - 個人開発
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-05T16:41:46+09:00'
+id: 22ceaeda839ca6eebc51
 organization_url_name: null
 slide: false
 ignorePublish: false
