@@ -3,12 +3,12 @@ title: Terraform ってそもそも何？インフラをコードで管理する
 tags:
   - Terraform
   - IaC
-  - Cloudflare
+  - cloudflare
   - インフラ
   - OpenTofu
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-10T23:21:58+09:00'
+id: 913de7903e10b0763c31
 organization_url_name: null
 slide: false
 ignorePublish: false
