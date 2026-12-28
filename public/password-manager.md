@@ -47,11 +47,12 @@ agreed_posting_campaign_term: false
 
 ## パスワード管理の選択肢
 
-まずは候補を並べました。大きく分けると「サービスに任せる」か「自分でサーバーを持つ」か「ファイルで持つ」かです。
+まずは候補を並べました。大きく分けると「サービスに任せる」か「自分でサーバーを持つ」か「ファイルで持つ」かです。ブラウザに付いているパスワード保存も、立派な選択肢の一つです。
 
 | 候補                    | 種類             | 良いところ                                            | 気になるところ                                   |
 | ----------------------- | ---------------- | ----------------------------------------------------- | ------------------------------------------------ |
 | Bitwarden（公式クラウド） | サービス         | オープンソース。無料プランでも個人なら十分使える      | サーバーは Bitwarden 社に任せることになる        |
+| Google パスワードマネージャー | サービス         | Chrome・Android に組み込まれていて、Google アカウントだけで使い始められる。パスキーも保存・同期できる | Chrome と Android が中心で、それ以外のブラウザや環境では使いにくい。Google アカウントに寄せることになる |
 | 1Password               | サービス         | 使い勝手が良い。保管庫とタグで整理しやすい            | 有料。自前運用ではない                           |
 | Proton Pass             | サービス         | 無料枠が広め。メールエイリアスも作れる                | パスワードマネージャーとしては比較的新しい       |
 | KeePassXC               | ファイル         | サーバー不要。データベースはファイル 1 つ             | 端末間の同期は自分で用意する                     |
@@ -270,5 +271,6 @@ Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/...' vio
 - [NodeWarden（GitHub）](https://github.com/shuaiplus/nodewarden)
 - [Vaultwarden（GitHub）](https://github.com/dani-garcia/vaultwarden)
 - [Bitwarden: Automatic Logout or Lock](https://bitwarden.com/help/vault-timeout/)
+- [Get started with Google Password Manager](https://support.google.com/accounts/answer/6208650)
 - [Cloudflare Containers FAQ](https://developers.cloudflare.com/containers/faq/)
 - [Cloudflare Web Analytics FAQ](https://developers.cloudflare.com/web-analytics/faq/)
