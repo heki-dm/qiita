@@ -63,7 +63,7 @@ agreed_posting_campaign_term: false
 料金やプランの内容は執筆時点（2026 年 12 月）のものです。使う前に各サービスの公式ページを確認してください。
 :::
 
-なお、この表は各サービスの公式情報をもとにまとめたものです。自分が実際に使ったことがあるのは Vaultwarden と NodeWarden だけで、1Password・Proton Pass・KeePassXC は触ったことがありません。
+なお、1Password・Proton Pass・KeePassXC は実際には触ったことがないので、この表は各サービスの公式情報をもとにまとめています。
 
 自分は「自分のインフラで持ちたい」が先にあったので、セルフホストの 2 つから選ぶことになりました。
 
