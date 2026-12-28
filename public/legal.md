@@ -7,8 +7,8 @@ tags:
   - 特定商取引法
   - 利用規約
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-28T23:40:55+09:00'
+id: d28e8b8a88a2b9b78917
 organization_url_name: null
 slide: false
 ignorePublish: false
